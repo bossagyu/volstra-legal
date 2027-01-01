@@ -20,7 +20,7 @@
 
 **通知のみ、許可を求めます。**次のお知らせに使います。どれも、設定の「通知」でオン・オフを選べます。
 - 休憩タイマーが終わったこと（アプリを閉じている間も）
-- 毎日の知らせ（今日のメニュー・鍛えてよくなった部位・しばらく記録がないこと。オンにした場合のみ。1 日分を 1 通にまとめて、選んだ時刻に届きます）
+- 毎日の知らせ（今日のメニュー・予定を置いた日・鍛えてよくなった部位・しばらく記録がないこと。オンにした場合のみ。1 日分を 1 通にまとめて、選んだ時刻に届きます）
 
 **通知の内容は端末内で作られ、外部に送信されません。**許可しなくても、通知でのお知らせ以外のすべての機能が使えます。許可は、休憩の通知がオンのときに休憩タイマーが初めて始まったとき、毎日の知らせをオンにしたとき、または設定の「通知」で「いま許可する」を押したときにお尋ねします。
 
@@ -64,7 +64,7 @@ All data the app handles — workout records, body weight, custom exercises, tem
 
 **Notifications only, with your permission.** Used for the following, each of which you can turn on or off under Settings > Notifications:
 - telling you when the rest timer has finished, including while the app is closed
-- daily reminders (today's menu, muscles ready to train, and no workout for a while; only if you turn them on; combined into one notification a day, sent at the time you choose)
+- daily reminders (today's menu, days you planned a workout, muscles ready to train, and no workout for a while; only if you turn them on; combined into one notification a day, sent at the time you choose)
 
 **Notifications are composed on your device and are never sent anywhere.** You can decline; every feature except the notifications themselves still works. We ask for permission when the rest timer first starts with rest notifications turned on, when you turn on a daily reminder, or when you tap "Allow now" under Settings > Notifications.
 
